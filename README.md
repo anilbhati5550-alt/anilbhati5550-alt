@@ -17,10 +17,10 @@
 
 ```typescript
 const anilBhati = {
-  title: "CS Student",
+  title: "CS Student","Software Developer",
   stack: [
-    "GitHub", "Git", "REST APIs", "Full-Stack Development",
-    "Prompt Engineering", "Microsoft Office", "MySQL",
+    "GitHub", "Git", "REST APIs", "Full-Stack Development","Software Developer",
+    "Prompt Engineering", "Microsoft Office", "MySQL","PostgreSQL",
     "Software Deployment", "Prisma ORM", "MongoDB",
     "React.js", "Node.js", "SaaS", "AngularJS",
   ],
