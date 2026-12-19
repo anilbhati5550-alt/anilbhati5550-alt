@@ -67,23 +67,23 @@ An AI-powered portfolio chatbot that answers questions about me as a candidate â
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=html,py" />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,py" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,angular" />
+<img src="https://skillicons.dev/icons?i=react,angular,tailwind" />
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,express" />
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 
 **Dev Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,figma" />
 
 **Additional Skills**
 
@@ -91,6 +91,14 @@ An AI-powered portfolio chatbot that answers questions about me as a candidate â
 
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-7dd3fc?style=for-the-badge&logoColor=white)
 ![Full-Stack Development](https://img.shields.io/badge/Full--Stack%20Development-7dd3fc?style=for-the-badge&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7dd3fc?style=for-the-badge&logoColor=white)
+![JWT Authentication](https://img.shields.io/badge/JWT%20Authentication-7dd3fc?style=for-the-badge&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-7dd3fc?style=for-the-badge&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7dd3fc?style=for-the-badge&logoColor=white)
+![System Design Basics](https://img.shields.io/badge/System%20Design%20Basics-7dd3fc?style=for-the-badge&logoColor=white)
+![Responsive UI](https://img.shields.io/badge/Responsive%20UI-7dd3fc?style=for-the-badge&logoColor=white)
+![Caching](https://img.shields.io/badge/Caching-7dd3fc?style=for-the-badge&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-7dd3fc?style=for-the-badge&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7dd3fc?style=for-the-badge&logoColor=white)
 ![Software Deployment](https://img.shields.io/badge/Software%20Deployment-7dd3fc?style=for-the-badge&logoColor=white)
 ![SaaS](https://img.shields.io/badge/SaaS-7dd3fc?style=for-the-badge&logoColor=white)
